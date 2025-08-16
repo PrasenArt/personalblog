@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Pribadi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Blog Pribadi</h1>
+    <p>Catatan perjalanan, ide, dan pembelajaran</p>
+    <nav>
+      <a href="#" onclick="showPage('home')">Home</a>
+      <a href="#" onclick="showPage('about')">Tentang</a>
+      <a href="#" onclick="showPage('contact')">Kontak</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Halaman Home -->
+    <div id="home">
+      <div class="post" onclick="openPost(0)">
+        <h2>Postingan Pertama</h2>
+        <p class="date">17 Agustus 2025</p>
+        <p>Ini adalah contoh postingan pertama di blog pribadiku...</p>
+      </div>
+
+      <div class="post" onclick="openPost(1)">
+        <h2>Belajar HTML & CSS</h2>
+        <p class="date">20 Agustus 2025</p>
+        <p>HTML dan CSS adalah dasar untuk membuat website modern...</p>
+      </div>
+    </div>
+
+    <!-- Halaman Tentang -->
+    <div id="about" style="display:none;">
+      <h2>Tentang Saya</h2>
+      <p>Halo, saya adalah penulis blog ini. Blog ini dibuat untuk berbagi catatan, pengalaman, dan ide.</p>
+    </div>
+
+    <!-- Halaman Kontak -->
+    <div id="contact" style="display:none;">
+      <h2>Kontak</h2>
+      <p>Email: <b>emailku@example.com</b></p>
+    </div>
+
+    <!-- Halaman Detail Post -->
+    <div id="detail"></div>
+  </main>
+
+  <footer>
+    © 2025 Blog Pribadi | Dibuat dengan ❤️
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
